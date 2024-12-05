@@ -9,7 +9,6 @@ Thanks to Mike's work we have a fully fleshed out American focus tree for the DN
 ![image](https://github.com/user-attachments/assets/f454a89f-53e4-4102-87a2-e61880ee3a49)
 ![image](https://github.com/user-attachments/assets/cf8ef67d-36a2-4f3f-a864-2a15d94166d3)
 ![image](https://github.com/user-attachments/assets/cd7c802e-d048-49f3-b2d6-7ed1901601e9)
-What we have showed here is just the initial tree. If you want to see the alt history paths go and play Rise of Nations from GitHub for yourself.
 # New Starting Screen
 Thanks to me, Xaelor we have reduced the popup spam from the beggining, making everything more clear, accessible and less laggy.
 You can see the new menu [here](https://www.youtube.com/watch?v=bTRJTG9nisQ)
