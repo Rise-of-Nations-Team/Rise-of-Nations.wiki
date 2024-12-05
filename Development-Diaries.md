@@ -1,1 +1,0 @@
-Development diaries for RoN
