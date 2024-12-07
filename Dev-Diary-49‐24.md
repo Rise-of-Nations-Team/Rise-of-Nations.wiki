@@ -1,7 +1,7 @@
 Hello, we have prepared the first RoN diary.
 In the last week we moved the mod forward quite a lot. We finished a lot of stuff while starting new [mini project](https://github.com/stuffi3000/Rise-of-Nations/wiki/Dev-Diary-49%E2%80%9024#the-great-war-roleplay-integration).
-# American DNC Focus Tree
-Thanks to Mike's work we have a fully fleshed out American focus tree for the DNC era.
+# American [DNC](https://github.com/stuffi3000/Rise-of-Nations/wiki/Era-Mechanic#1900-1909---dawn-of-the-new-century) Focus Tree
+Thanks to Mike's work we have a fully fleshed out American focus tree for the [DNC era](https://github.com/stuffi3000/Rise-of-Nations/wiki/Era-Mechanic#1900-1909---dawn-of-the-new-century).
 ![image](https://github.com/user-attachments/assets/efaa6e9e-3c9b-4573-9f69-6482190fb4f3)
 ![image](https://github.com/user-attachments/assets/5b97eb7e-1801-462d-8dec-83bb8da15574)
 ![image](https://github.com/user-attachments/assets/4fc554bb-dd30-49ec-89db-5538e09f5b7f)
@@ -13,7 +13,7 @@ Thanks to Mike's work we have a fully fleshed out American focus tree for the DN
 Thanks to me, Xaelor we have reduced the popup spam from the beggining, making everything more clear, accessible and less laggy.
 You can see the new menu [here](https://www.youtube.com/watch?v=bTRJTG9nisQ)
 # [The Great War RolePlay](https://steamcommunity.com/sharedfiles/filedetails/?id=3226668008) integration
-At this moment most of the team is focused on integrating this mod to make WW1 more fleshed out while making it compatible with the current Rise of Nations mechanics.
+At this moment most of the team is focused on integrating this mod to make [WW1](https://github.com/stuffi3000/Rise-of-Nations/wiki/Era-Mechanic#1910-1918---world-war-one) more fleshed out while making it compatible with the current Rise of Nations mechanics.
 # 1.6.1 Mini Update
 We have decided to release a mini update 1.6.1 in order to fix major issues with the release of Götterdämmerung DLC and Rise of Nations - Final Strike. Because the next update will not be released in the near future the [new starting screen](Dev-Diary-49%E2%80%9024#new-starting-screen) is also included to give you this great QoL change.
 
