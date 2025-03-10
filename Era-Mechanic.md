@@ -14,5 +14,5 @@ The **1949–1979 period** in *Rise of Nations* delves into the height of the **
 The **1980–1999 period** in *Rise of Nations* highlights the waning years of the **Cold War**, the collapse of the **Soviet Union**, and the emergence of a unipolar world. This era focuses on economic reform, the rise of digital technology, and navigating the geopolitical shifts of the post-Cold War world, setting the stage for the 21st century.
 ## 2000-2029 Modern Day
 The **2000–2029 period** in *Rise of Nations* represents the modern era, defined by rapid globalization, technological advancements, and complex geopolitical challenges. This era emphasizes modern warfare, cyber technologies, and the balance between diplomacy and conflict in an interconnected yet volatile world.
-## 2030-2060 Modern Day
-The **2030–2060 period** in *Rise of Nations* is the finishing era. There is not much stuff to do and it serves to finish off the wars from the Modern Day.
+## 2030-2060 Era of Tomorrow
+The **2030–2060 period** in *Rise of Nations* is the last era. There is not much stuff to do and it serves to finish off the wars from the Modern Day.
