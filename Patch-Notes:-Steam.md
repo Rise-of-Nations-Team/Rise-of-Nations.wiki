@@ -4,6 +4,6 @@
 ## Bugfixes
 - Fixed Post-33 WW2: 
 ## QoL
-- Removed 1933 Branches
+- Removed Generic 1933 Branches
 ## GFX
 - 
