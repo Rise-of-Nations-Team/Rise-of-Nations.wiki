@@ -4,6 +4,7 @@
 ## Bugfixes
 - Fixed Post-33 WW2: Turkey
 - Fixed In-Game Settings to Work Properly
+- Subscription advert removed (issue exclusive to MacOS)
 ## QoL
 - Reduced mod size
 - Improved bookmarks
