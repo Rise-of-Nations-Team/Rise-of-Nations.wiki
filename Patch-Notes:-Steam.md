@@ -6,3 +6,5 @@
 - Fixed In-Game Settings to Work Properly
 ## QoL
 - Reduced mod size
+## GFX
+- Restored old UI style
