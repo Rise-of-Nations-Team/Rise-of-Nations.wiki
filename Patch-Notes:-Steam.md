@@ -5,4 +5,4 @@
 - Fixed Post-33 WW2: Turkey
 - Fixed In-Game Settings to Work Properly
 ## QoL
-- 
+- Reduced mod size
