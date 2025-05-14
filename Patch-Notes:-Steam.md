@@ -1,13 +1,9 @@
-# Final Strike - 1.6.3
+# Final Strike - 1.6.4
 ## Additions
-- Enhanced German WW2 Tree
-- Reverted changes to DNC Germany
+- 
 ## Bugfixes
-- Fixed Post-33 WW2: Turkey
-- Fixed In-Game Settings to Work Properly
-- Subscription advert removed (issue exclusive to MacOS)
+- Fixed Post-33 WW2: 
 ## QoL
-- Reduced mod size
-- Improved bookmarks
+- Removed 1933 Branches
 ## GFX
-- Restored old UI style
+- 
