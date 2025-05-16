@@ -5,5 +5,6 @@
 - Fixed Post-33 WW2: 
 ## QoL
 - Removed Generic 1933 Branches
+- Dramatically reduced mod size
 ## GFX
 - Improved focus icons: WW2 Albania
