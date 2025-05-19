@@ -6,6 +6,6 @@
 - Fixed Infinite Event Loop for US House
 ## QoL
 - Removed Generic 1933 Branches
-- Dramatically reduced mod size
+- Reduced mod size
 ## GFX
 - Improved focus icons: WW2 Albania
