@@ -1,5 +1,6 @@
 # Final Strike - 1.6.5
 ## Additions
+- Added Ethiopian focus tree WW2
 - Revamped British Raj Tree WW2
 ## Bugfixes
 - Fixed Post-33 WW2: Germany
