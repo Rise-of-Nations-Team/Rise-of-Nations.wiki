@@ -5,7 +5,8 @@
 - Fixed Post-33 WW2: Germany
 - Fixed Infinite Event Loop for US House
 ## QoL
-- Removed Generic 1933 Branches
+- Removed Generic 1933 Tree
 - Reduced mod size
+- Generic advisor removal done in a better way
 ## GFX
 - Improved focus icons: WW2 Albania
