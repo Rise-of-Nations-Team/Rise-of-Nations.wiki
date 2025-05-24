@@ -7,6 +7,7 @@
 - Reichstag Fire Event now fires
 - Old RUE tag fully replaced with RUS
 - Treaty of Ouchy is now locked behind Custom Peace Deals option
+- Optimized code for WW2 Hungary (Advisors are back, very slight lag decrease)
 ## QoL
 - Removed Generic 1933 Tree
 - Reduced mod size
