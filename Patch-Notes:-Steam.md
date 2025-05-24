@@ -4,6 +4,7 @@
 ## Bugfixes
 - Fixed Post-33 WW2: Germany
 - Fixed Infinite Event Loop for US House
+- Reichstag Fire Event now fires
 ## QoL
 - Removed Generic 1933 Tree
 - Reduced mod size
