@@ -2,6 +2,7 @@
 ## Additions
 - Added Ethiopian focus tree WW2
 - Revamped British Raj Tree WW2
+- Added/converted hundreds of advisors
 ## Bugfixes
 - Fixed Post-33 WW2: Germany
 - Fixed Infinite Event Loop for US House
@@ -14,7 +15,6 @@
 - Removed Generic 1933 Tree
 - Reduced mod size
 - Generic advisor removal done in a better way
-- Added/converted hundreds of advisors
 ## GFX
 - Improved focus icons: WW2 Albania
 - Improved a few Finland WW2 & Bulgaria WW1 portraits
