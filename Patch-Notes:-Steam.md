@@ -8,7 +8,7 @@
 - Fixed Post-33 WW2: Germany
 - Fixed Infinite Event Loop for US House
 - Reichstag Fire Event now fires
-- Old RUE tag fully replaced with RUS
+- Old RUE, PRS tags fully replaced
 - Treaty of Ouchy is now locked behind Custom Peace Deals option
 - Optimized code for WW2 Hungary (slight lag decrease)
 - Replaced non-existing fonts
