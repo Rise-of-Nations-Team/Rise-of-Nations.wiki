@@ -15,6 +15,7 @@
 - Removed Generic 1933 Tree
 - Reduced mod size
 - Generic advisor removal done in a better way
+- Updated special projects
 ## GFX
 - Improved focus icons: WW2 Albania
 - Improved a few Finland WW2 & Bulgaria WW1 portraits
