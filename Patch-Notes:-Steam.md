@@ -5,7 +5,7 @@
 - Added/converted hundreds of advisors
 - Added non-NSB land cruisers
 ## Bugfixes
-- Fixed Post-33 WW2: Germany
+- Fixed Post-33 WW2: Germany, Japan
 - Fixed Infinite Event Loop for US House
 - Reichstag Fire Event now fires
 - Old RUE, PRS tags fully replaced
