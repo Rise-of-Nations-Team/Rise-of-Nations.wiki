@@ -13,7 +13,7 @@
 - Optimized code for WW2 Hungary (slight lag decrease)
 - Replaced non-existing fonts
 - Fixed special projects
-- NKVD Chiefs are now available as advisors
+- NKVD/KGB Chiefs are now available as advisors for the USSR
 ## QoL
 - Removed Generic 1933 Tree
 - Reduced mod size
