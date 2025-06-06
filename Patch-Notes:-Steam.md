@@ -1,4 +1,4 @@
-# Final Strike - 1.6.5
+# Anniversary Update - 1.6.5
 ## Additions
 - Added Ethiopian focus tree WW2
 - Revamped British Raj Tree WW2
@@ -21,4 +21,4 @@
 - Increased cost of German propaganda
 ## GFX
 - Improved focus icons: WW2 Albania
-- Improved a few Finland WW2 & Bulgaria WW1 portraits
+- Improved a few portraits
