@@ -2,7 +2,8 @@
 ## Additions
 - Added Iceland for Interwar/WW2 as Danish subject
 ## Bugfixes
-- Fix USA election events
+- Fixed USA election events
+- Fixed gaps in Interservice Rivalry BOP for WW2 Japan
 ## QoL
 - Drastically reduced lag (almost to vanilla performance)
 ## GFX
