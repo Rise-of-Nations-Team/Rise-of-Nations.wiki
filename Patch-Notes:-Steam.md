@@ -9,4 +9,4 @@
 ## GFX
 - 
 ## Removals
-- Removed economic system to be replaced with a better system later 
+- Removed the economy system
