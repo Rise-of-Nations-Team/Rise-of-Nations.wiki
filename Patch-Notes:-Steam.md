@@ -6,9 +6,10 @@
 ## Bugfixes
 - Fixed USA election events
 - Fixed gaps in Interservice Rivalry BOP for WW2 Japan
+- Fixed missing portraits in MD
 ## QoL
 - Drastically reduced lag (almost to vanilla performance)
 ## GFX
-- 
+- Improved focus icons: WW2 Bulgaria
 ## Removals
 - Removed the economy system
