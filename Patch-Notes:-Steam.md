@@ -9,6 +9,7 @@
 - Fixed missing portraits in MD
 - Fixed swapped OOBs for the Congos (1949-2016)
 - WW2 Yugoslav Pressure events appear correctly
+- Fixed missing capital cities for Siberia
 ## QoL
 - Drastically reduced lag (almost to vanilla performance)
 ## GFX
