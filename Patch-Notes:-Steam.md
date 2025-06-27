@@ -14,3 +14,4 @@
 - Improved focus icons: WW2 Bulgaria
 ## Removals
 - Removed the economy system
+- Removed tags: `ROP`
