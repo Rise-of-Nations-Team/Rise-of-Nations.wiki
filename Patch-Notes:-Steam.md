@@ -8,6 +8,7 @@
 - Fixed gaps in Interservice Rivalry BOP for WW2 Japan
 - Fixed missing portraits in MD
 - Fixed swapped OOBs for the Congos (1949-2016)
+- WW2 Yugoslav Pressure events appear correctly
 ## QoL
 - Drastically reduced lag (almost to vanilla performance)
 ## GFX
