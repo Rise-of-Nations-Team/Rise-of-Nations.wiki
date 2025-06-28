@@ -3,6 +3,7 @@
 - Added Iceland for Interwar/WW2 as Danish subject
 - Added Devastation
 - Added more game rules and settings
+- Added characters for Lithuania, Estonia, Latvia (1900-1949)
 ## Bugfixes
 - Fixed USA election events
 - Fixed gaps in Interservice Rivalry BOP for WW2 Japan
@@ -13,6 +14,11 @@
 ## QoL
 - Drastically reduced lag (almost to vanilla performance)
 ## GFX
+- Added new generic portraits
+- Added Hermann Goering, Reza Shah Pahlavi, Sun-li Yen, Joao Baptista Mascarenhas de Morais, Matyas Rákosi, Michael Collins, Jaino Cuadros, Freeman Freeman Thomas, Lord Willingdon, Plaek Phibunsongkhram portraits by MiketheGibus
+- Added Ramsay MacDonald portrait by Lukedy
+- Added Leopold II portrait by noncker
+- Added numerous WW1 portraits by artists of TGWR
 - Improved focus icons: WW2 Bulgaria
 ## Removals
 - Removed the economy system
