@@ -12,6 +12,7 @@
 - WW2 Yugoslav Pressure events appear correctly
 - Fixed missing capital cities for Siberia
 ## QoL
+- Added 100 building slots
 - Drastically reduced lag (almost to vanilla performance)
 ## GFX
 - Added new generic portraits
