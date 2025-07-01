@@ -4,6 +4,7 @@
 - Added Devastation
 - Added more game rules and settings
 - Added characters for Lithuania, Estonia, Latvia (1900-1949)
+- Added Soviet Defense missions from vanilla
 ## Bugfixes
 - Fixed USA election events
 - Fixed gaps in Interservice Rivalry BOP for WW2 Japan
