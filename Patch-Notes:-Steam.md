@@ -20,6 +20,7 @@
 - Added Hermann Goering, Reza Shah Pahlavi, Sun-li Yen, Joao Baptista Mascarenhas de Morais, Matyas Rákosi, Michael Collins, Jaino Cuadros, Freeman Freeman Thomas, Lord Willingdon, Plaek Phibunsongkhram portraits by MiketheGibus
 - Added Ramsay MacDonald portrait by Lukedy
 - Added Leopold II portrait by noncker
+- Added Ferdinand Foch, Joseph Joffre, Philippe Petain, Robert Nivelle portraits by Ergovius
 - Added numerous WW1 portraits by artists of TGWR
 - Improved focus icons: WW2 Bulgaria
 ## Removals
