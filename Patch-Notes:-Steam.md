@@ -13,6 +13,7 @@
 - WW2 Yugoslav Pressure events appear correctly
 - Fixed missing capital city for Siberia
 ## QoL
+- Ungern-Sternberg lives up to 1959 if he's not killed and has new cool traits 😎
 - Added 100 building slots
 - Drastically reduced lag (almost to vanilla performance)
 ## GFX
@@ -21,6 +22,8 @@
 - Added Ramsay MacDonald portrait by Lukedy
 - Added Leopold II portrait by noncker
 - Added Ferdinand Foch, Joseph Joffre, Philippe Petain, Robert Nivelle portraits by Ergovius
+- Added Ivan Lukich Turkel portrait by ShotPT
+- Added Josef Grohe portraits by Harry
 - Added numerous WW1 portraits by artists of TGWR
 - Improved focus icons: WW2 Bulgaria
 ## Removals
