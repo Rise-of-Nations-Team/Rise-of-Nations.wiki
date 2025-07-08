@@ -18,7 +18,7 @@
 - Drastically reduced lag (almost to vanilla performance)
 ## GFX
 - Added new generic portraits
-- Added Hermann Goering, Reza Shah Pahlavi, Sun-li Yen, Joao Baptista Mascarenhas de Morais, Matyas Rákosi, Michael Collins, Jaino Cuadros, Freeman Freeman Thomas, Lord Willingdon, Plaek Phibunsongkhram portraits by MiketheGibus
+- Added Hermann Goering, Reza Shah Pahlavi, Sun-li Yen, Joao Baptista Mascarenhas de Morais, Matyas Rákosi, Michael Collins, Jaino Cuadros, Freeman Freeman Thomas, Lord Willingdon, Plaek Phibunsongkhram, Victor Hope portraits by MiketheGibus
 - Added Ramsay MacDonald portrait by Lukedy
 - Added Leopold II portrait by noncker
 - Added Ferdinand Foch, Joseph Joffre, Philippe Petain, Robert Nivelle portraits by Ergovius
