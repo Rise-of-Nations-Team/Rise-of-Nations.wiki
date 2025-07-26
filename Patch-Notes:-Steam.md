@@ -1,9 +1,10 @@
 # July Update - 1.7.0
 ## Additions
+
 - Added Iceland for Interwar/WW2 as Danish subject
 - Added Devastation
 - Added more game rules and settings
-- Added characters for Lithuania, Estonia, Latvia (1900-1949)
+- Added characters for Lithuania, Estonia, Latvia, Tannu Tuva (1900-1949)
 - Added Soviet Defense missions from vanilla
 ## Bugfixes
 - Fixed USA election events
