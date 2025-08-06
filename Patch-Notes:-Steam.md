@@ -6,6 +6,7 @@
 - Added more game rules and settings
 - Added characters for Lithuania, Estonia, Latvia, Tannu Tuva (1900-1949)
 - Added Soviet Defense missions from vanilla
+- Added most vanilla tags.
 ## Bugfixes
 - Fixed USA election events
 - Fixed gaps in Interservice Rivalry BOP for WW2 Japan
@@ -23,4 +24,4 @@
 - Improved focus icons through WW2.
 ## Removals
 - Removed the economy system
-- Removed tags: `ROP` - Republic of Poland, `CRE` - Crimea, `TSS` - Communist Crimea, `CXG` - Hong Kong
+- Removed duplicate tags.
