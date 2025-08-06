@@ -1,6 +1,13 @@
 # July Update - 1.7.0
 
 ## Additions
+- Added Belgian Congo for all scenarios before 1960.
+- Reworked WW2 Polish focus tree
+- Reworked WW2 Nationalist Chinese focus tree
+- Revamped WW2 Cuban focus tree
+- Added WW2 Congolese focus tree
+- Added a mini event chain for Rommel's forced suicide
+- Partially reintegrated Expert AI
 - Added Iceland for Interwar/WW2 as Danish subject
 - Added Devastation
 - Added more game rules and settings
@@ -14,14 +21,21 @@
 - Fixed swapped OOBs for the Congos (1949-2016)
 - WW2 Yugoslav Pressure events appear correctly
 - Fixed missing capital city for Siberia
+- Fixed the nuke system
+- Fixed the requirements to form Generalgouvernment
 ## QoL
 - Ungern-Sternberg lives up to 1959 if he's not killed and has new cool traits 😎
 - Added 100 building slots
 - Drastically reduced lag (almost to vanilla performance)
+- Synchronized vanilla traits
+- Added cored for Silesia, Kashubia, Corsica, Balochistan
 ## GFX
 - Added new generic portraits
 - Added a lot of WW1 portraits.
 - Improved focus icons through WW2.
+- China's blue...
+- Improved German advisor icons
 ## Removals
 - Removed the economy system
 - Removed duplicate tags.
+- Removed the dual tree for WW2 Communist China
