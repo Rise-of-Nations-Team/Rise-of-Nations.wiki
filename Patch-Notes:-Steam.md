@@ -1,6 +1,6 @@
 # July Update - 1.7.0
-## Additions
 
+## Additions
 - Added Iceland for Interwar/WW2 as Danish subject
 - Added Devastation
 - Added more game rules and settings
@@ -19,14 +19,8 @@
 - Drastically reduced lag (almost to vanilla performance)
 ## GFX
 - Added new generic portraits
-- Added Hermann Goering, Reza Shah Pahlavi, Sun-li Yen, Joao Baptista Mascarenhas de Morais, Matyas Rákosi, Michael Collins, Jaino Cuadros, Freeman Freeman Thomas, Lord Willingdon, Plaek Phibunsongkhram, Victor Hope portraits by MiketheGibus
-- Added Ramsay MacDonald portrait by Lukedy
-- Added Leopold II portrait by noncker
-- Added Ferdinand Foch, Joseph Joffre, Philippe Petain, Robert Nivelle portraits by Ergovius
-- Added Ivan Lukich Turkel portrait by ShotPT
-- Added Josef Grohe portraits by Harry
-- Added numerous WW1 portraits by artists of TGWR
-- Improved focus icons: WW2 Bulgaria
+- Added a lot of WW1 portraits.
+- Improved focus icons through WW2.
 ## Removals
 - Removed the economy system
 - Removed tags: `ROP` - Republic of Poland, `CRE` - Crimea, `TSS` - Communist Crimea, `CXG` - Hong Kong
