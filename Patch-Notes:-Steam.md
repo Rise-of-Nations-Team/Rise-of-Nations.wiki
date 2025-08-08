@@ -24,6 +24,7 @@
 - Fixed the nuke system
 - Fixed the requirements to form Generalgouvernment
 - Many events will display as they were intended to
+- Greece will no longer have base game national spirits
 ## QoL
 - Ungern-Sternberg lives up to 1959 if he's not killed and has new cool traits 😎
 - Added 100 building slots
