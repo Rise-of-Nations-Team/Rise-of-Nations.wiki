@@ -6,14 +6,14 @@
 - Reworked WW2 Nationalist Chinese focus tree
 - Revamped WW2 Cuban focus tree
 - Added WW2 Congolese focus tree
+- Added DNC Morocco focus tree
 - Added a mini event chain for Rommel's forced suicide
 - Partially reintegrated Expert AI
 - Added Iceland for Interwar/WW2 as Danish subject
 - Added Devastation
 - Added more game rules and settings
-- Added characters for Lithuania, Estonia, Latvia, Tannu Tuva (1900-1949)
 - Added Soviet Defense missions from vanilla
-- Added most vanilla tags.
+- Added most vanilla tags
 ## Bugfixes
 - Fixed USA election events
 - Fixed gaps in Interservice Rivalry BOP for WW2 Japan
@@ -34,11 +34,11 @@
 - Added cored for Silesia, Kashubia, Corsica, Balochistan
 ## GFX
 - Added new generic portraits
-- Added a lot of WW1 portraits.
-- Improved focus icons through WW2.
+- Added a lot of WW1 portraits
+- Improved focus icons through WW2
 - China's blue...
 - Improved German advisor icons
 ## Removals
 - Removed the economy system
-- Removed duplicate tags.
+- Removed duplicate tags
 - Removed the dual tree for WW2 Communist China
