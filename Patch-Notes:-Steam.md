@@ -7,6 +7,7 @@
 - Revamped WW2 Cuban focus tree
 - Added WW2 Congolese focus tree
 - Added DNC Morocco focus tree
+- Added DNC Spanish focus tree
 - Added a mini event chain for Rommel's forced suicide
 - Partially reintegrated Expert AI
 - Added Iceland for Interwar/WW2 as Danish subject
@@ -19,6 +20,7 @@
 - Fixed gaps in Interservice Rivalry BOP for WW2 Japan
 - Fixed missing portraits in MD
 - Fixed swapped OOBs for the Congos (1949-2016)
+- Fixed 2016 Libyan OOBs
 - WW2 Yugoslav Pressure events appear correctly
 - Fixed missing capital city for Siberia
 - Fixed the nuke system
@@ -26,10 +28,11 @@
 - Many events will display as they were intended to
 - Greece will no longer have base game national spirits
 - Economic Effect of Versailles is replaced by The Great Depression
+- Fixed a ton of typos
 ## QoL
 - Ungern-Sternberg lives up to 1959 if he's not killed and has new cool traits 😎
 - Added 100 building slots
-- Drastically reduced lag (almost to vanilla performance)
+- Drastically reduced lag
 - Synchronized vanilla traits
 - Added cored for Silesia, Kashubia, Corsica, Balochistan
 ## GFX
@@ -41,4 +44,4 @@
 ## Removals
 - Removed the economy system
 - Removed duplicate tags
-- Removed the dual tree for WW2 Communist China
+- Removed the dual tree for WW2 Communist China, Brazil
