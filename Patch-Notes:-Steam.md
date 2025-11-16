@@ -7,7 +7,6 @@
 - Revamped WW2 Cuban focus tree
 - Added WW2 Congolese focus tree
 - Added DNC Morocco focus tree
-- Added DNC Spanish focus tree
 - Added a mini event chain for Rommel's forced suicide
 - Partially reintegrated Expert AI
 - Added Iceland for Interwar/WW2 as Danish subject
