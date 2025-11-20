@@ -13,6 +13,7 @@
 - Added Devastation
 - Added more game rules and settings
 - Added Soviet Defence missions from vanilla
+- Added War Exhaustion
 - 2nd Libyan Civil War is more accurate
 ## Bugfixes
 - Fixed USA election events
