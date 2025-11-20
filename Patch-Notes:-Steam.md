@@ -27,6 +27,7 @@
 - Many events will display as they were intended to
 - Greece will no longer have base game national spirits
 - Economic Effect of Versailles is replaced by The Great Depression
+- Fixed some mistakes in start dates
 - Fixed a ton of typos
 ## QoL
 - Ungern-Sternberg lives up to 1959 if he's not killed and has new cool traits 😎
