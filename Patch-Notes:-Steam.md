@@ -1,5 +1,5 @@
-# July Update - 1.7.0
-## Upated to 1.17
+# November Update - 1.7.0
+## Updated to 1.17
 ## Additions
 - Added Belgian Congo for all scenarios before 1960.
 - Reworked WW2 Polish focus tree
