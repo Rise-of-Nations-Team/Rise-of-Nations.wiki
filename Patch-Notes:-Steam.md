@@ -13,7 +13,6 @@
 - Added Devastation
 - Added more game rules and settings
 - Added Soviet Defence missions from vanilla
-- Added most vanilla tags
 - 2nd Libyan Civil War is more accurate
 ## Bugfixes
 - Fixed USA election events
@@ -34,6 +33,7 @@
 - Added 100 building slots
 - Drastically reduced lag
 - Synchronized vanilla traits
+- Partially synchronized the map
 - Added cores for Silesia, Kashubia, Corsica, Balochistan, Nenetsia
 ## GFX
 - Added new generic portraits
@@ -43,5 +43,4 @@
 - Improved German advisor icons
 ## Removals
 - Removed the economy system
-- Removed duplicate tags
 - Removed the dual tree for WW2 Communist China, Brazil
