@@ -7,5 +7,3 @@
 - Ethiopian military focuses no longer require you to own states in New England
 - Fixed some weirdness in France's DNC tree
 - Pointed some of the GFX to the correct files
-## Submodding
-- Made the script that handles formables easier to read
