@@ -1,5 +1,6 @@
 # November Update - 1.7.1
 ## Additions
+- Added Ukrainian names for Ukrainian states and victory points when under Ukrainian control
 ## Bugfixes
 - Goebbels and Rosenberg no longer available in 1900
 - Fixed some bugs in events
@@ -9,5 +10,6 @@
 - Fixed some weirdness in France's DNC tree
 - Pointed some of the GFX to the correct files
 ## QoL
+- Increased performance when states change controllers
 ## GFX
 ## Removals
