@@ -10,6 +10,7 @@
 - Fixed some weirdness in France's DNC tree
 - Pointed some of the GFX to the correct files
 - Santa Cruz de Tenerife and Memel are now in more correct locations
+- Fixed some states having the wrong names
 ## QoL
 - Increased performance when states change controllers
 ## GFX
