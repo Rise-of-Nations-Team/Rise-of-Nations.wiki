@@ -11,6 +11,7 @@
 - Pointed some of the GFX to the correct files
 - Santa Cruz de Tenerife and Memel are now in more correct locations
 - Fixed some states having the wrong names
+- Fixed a few bugs in the Chilean WW2 tree
 ## QoL
 - Increased performance when states change controllers
 ## GFX
