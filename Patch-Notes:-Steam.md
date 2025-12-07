@@ -1,9 +1,8 @@
 # December Update - 1.7.1
 ## Additions
 - Added Ukrainian names for Ukrainian states and victory points when under Ukrainian control
-## Crashes
-- A crash caused by a broken OOB after a few years of playing on most start dates has been fixed
 ## Bugfixes
+- A crash caused by a broken OOB after a few years of playing on most start dates has been fixed
 - Goebbels and Rosenberg no longer available in 1900
 - Fixed some bugs in events
 - Reichstag fire now correctly unlocks the focus when playing on the 1933 start date
