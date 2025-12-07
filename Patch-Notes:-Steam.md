@@ -1,4 +1,4 @@
-# November Update - 1.7.1
+# December Update - 1.7.1
 ## Additions
 - Added Ukrainian names for Ukrainian states and victory points when under Ukrainian control
 ## Crashes
