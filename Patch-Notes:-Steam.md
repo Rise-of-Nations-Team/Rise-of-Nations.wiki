@@ -9,7 +9,6 @@
 - Reichstag fire now correctly unlocks the focus when playing on the 1933 start date
 - Fixed some bugs related to formables
 - Ethiopian military focuses no longer require you to own states in New England
-- Pointed some of the GFX to the correct files
 - Santa Cruz de Tenerife and Klaipeda are now in more correct locations
 - Fixed some states having the wrong names
 - Fixed a few bugs in the Chilean WW2 tree
