@@ -120,3 +120,5 @@
 - Fixed a few bugs in the Chilean WW2 tree
 ## QoL
 - Increased performance when states change controllers
+## GFX
+- Uncompressed a lot of focus icons
