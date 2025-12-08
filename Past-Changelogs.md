@@ -104,3 +104,19 @@
 ## Removals
 - Removed the economy system
 - Removed the dual tree for WW2 Communist China, Brazil
+
+# December Update - 1.7.1
+## Additions
+- Added Ukrainian names for Ukrainian states and victory points when under Ukrainian control
+## Bugfixes
+- A crash caused by a broken OOB after a few years of playing on most start dates has been fixed
+- Goebbels and Rosenberg no longer available in 1900
+- Fixed some bugs in events
+- Reichstag fire now correctly unlocks the focus when playing on the 1933 start date
+- Fixed some bugs related to formables
+- Ethiopian military focuses no longer require you to own states in New England
+- Santa Cruz de Tenerife and Klaipeda are now in more correct locations
+- Fixed some states having the wrong names
+- Fixed a few bugs in the Chilean WW2 tree
+## QoL
+- Increased performance when states change controllers
