@@ -2,7 +2,7 @@ This guide is created for use with [Github Desktop](https://desktop.github.com/d
 
 **Creating a Local Copy of the Mod**
 * Launch the Hearts of Iron IV launcher. Then click **Mod Library**, then **UPLOAD MOD**, then **CREATE A MOD**.
-* For **Name**, make it **Rise of Nations** to match the mods name. **Version** can be made anything. For **Directory**, make it **mod/Rise-of-Nations**. For **Tags**, it doesn't matter.
+* For **Name**, make it **Rise of Nations [Beta]** to match the mods name. **Version** can be made anything. For **Directory**, make it **mod/Rise-of-Nations**. For **Tags**, it doesn't matter.
 * Click **CREATE MOD**, then click on **Playsets**, and add the new **Rise of Nations** to your playset. Then hover your mouse over the newly created mod, click the three dots on the right, then click on it, and **Show in Folder**. Finally, delete the **Rise-of-Nations** folder.
 
 **Installing Github Desktop:**
