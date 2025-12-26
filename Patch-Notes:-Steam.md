@@ -6,6 +6,7 @@
 ## Bugfixes
 - Fixed a crash after a few days of playing on the 1946 start date.
 - Eras should now switch correctly.
+- Fixed weird weather inconsistencies.
 ## QoL
 ## GFX
 ## Removals
