@@ -8,6 +8,7 @@
 - Eras should now switch correctly.
 - Fixed weird weather inconsistencies.
 - Certain buttons in the theater selection menu should now be fully displayed
+- Ships should now give naval dominance
 ## QoL
 ## GFX
 ## Removals
