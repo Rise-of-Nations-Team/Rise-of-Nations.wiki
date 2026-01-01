@@ -6,7 +6,6 @@
 ## Bugfixes
 - Fixed a crash after a few days of playing on the 1946 start date.
 - Eras should now switch correctly.
-- Fixed weird weather inconsistencies.
 - Certain buttons in the theater selection menu should now be fully displayed.
 ## QoL
 ## GFX
