@@ -7,6 +7,7 @@
 - Fixed a crash after a few days of playing on the 1946 start date.
 - Eras should now switch correctly.
 - Certain buttons in the theater selection menu should now be fully displayed.
+- The Hungarian "Reassert Old Claims" focuses and subsequent events should now reference the correct states.
 ## QoL
 ## GFX
 ## Removals
