@@ -8,6 +8,7 @@
 - Eras should now switch correctly.
 - Certain buttons in the theater selection menu should now be fully displayed.
 - The Hungarian "Reassert Old Claims" focuses and subsequent events should now reference the correct states.
+- German Historical AI should now correctly pick Hitler in the 1933 elections.
 ## QoL
 ## GFX
 ## Removals
