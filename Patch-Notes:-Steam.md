@@ -9,6 +9,7 @@
 - Certain buttons in the theater selection menu should now be fully displayed.
 - The Hungarian "Reassert Old Claims" focuses and subsequent events should now reference the correct states.
 - German Historical AI should now correctly pick Hitler in the 1933 elections.
+- Elections should now only fire one event.
 ## QoL
 ## GFX
 ## Removals
