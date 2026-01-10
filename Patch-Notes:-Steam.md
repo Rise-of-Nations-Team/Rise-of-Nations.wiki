@@ -10,6 +10,7 @@
 - The Hungarian "Reassert Old Claims" focuses and subsequent events should now reference the correct states.
 - German Historical AI should now correctly pick Hitler in the 1933 elections.
 - Elections should now only fire one event.
+- Control over the Bosphorus is now calculated correctly
 ## QoL
 ## GFX
 ## Removals
