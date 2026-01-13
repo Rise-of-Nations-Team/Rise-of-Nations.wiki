@@ -3,6 +3,8 @@
 - Added significantly more accurate coal distribution.
 - Added a decision as a backup for when the era doesn't change correctly. It shows up about 2 weeks into each era if you're still in the previous one.
 - Readded the map changes from last update.
+- Added a temporary solution for naval dominance.
+- Temporarily re-enabled the non-MTG (Man the Guns) naval tech tree.
 ## Bugfixes
 - Fixed a crash after a few days of playing on the 1946 start date.
 - Fixed a crash when loading in to the 1941 start date.
