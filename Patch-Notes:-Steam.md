@@ -1,4 +1,4 @@
-# January Update - 1.7.3
+# February Update - 1.7.3
 ## Additions
 - Added significantly more accurate coal distribution.
 - Added a decision as a backup for when the era doesn't change correctly. It shows up about 2 weeks into each era if you're still in the previous one.
