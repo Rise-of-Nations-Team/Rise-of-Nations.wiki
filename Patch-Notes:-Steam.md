@@ -10,11 +10,15 @@
 - Fixed a crash when loading in to the 1941 start date.
 - Eras should now switch correctly.
 - Certain buttons in the theater selection menu should now be fully displayed.
+- Occupation law icons should now be displayed correctly.
 - The Hungarian "Reassert Old Claims" focuses and subsequent events should now reference the correct states.
 - German Historical AI should now correctly pick Hitler in the 1933 elections.
 - Elections should now only fire one event.
 - Control over the Bosphorus is now calculated correctly.
 - Centrally Planned Economy no longer checks for a Malaysian focus if you're not Malaysia.
+- War justifications will no longer spawn an event every day.
+- Radar special project no longer incorrectly locked behind Götterdämmerung.
+- Some US national focuses did nothing.
 ## QoL
 ## GFX
 ## Removals
