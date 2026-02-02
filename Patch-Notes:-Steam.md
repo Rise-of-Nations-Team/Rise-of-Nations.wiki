@@ -12,14 +12,17 @@
 - Certain buttons in the theater selection menu should now be fully displayed.
 - Occupation law icons should now be displayed correctly.
 - The Hungarian "Reassert Old Claims" focuses and subsequent events should now reference the correct states.
-- German Historical AI should now correctly pick Hitler in the 1933 elections.
+- German Historical AI should now correctly picks Hitler in the 1933 elections.
 - Elections should now only fire one event.
-- Control over the Bosphorus is now calculated correctly.
+- Control over the Bosporus is now calculated correctly.
 - Centrally Planned Economy no longer checks for a Malaysian focus if you're not Malaysia.
 - War justifications will no longer spawn an event every day.
 - Radar special project no longer incorrectly locked behind Götterdämmerung.
-- Some US national focuses did nothing.
+- Added effects for some American focuses.
+- Operation Countenance now works correctly.
+- Konstantinos Logothetopoulos will be the Greek puppet leader if master is fascist.
 ## QoL
+- Characters reworked for the US.
 ## GFX
 ## Removals
 - Removed temporary solution for coal.
