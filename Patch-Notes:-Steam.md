@@ -6,6 +6,7 @@
 - Added a temporary solution for naval dominance.
 - Added a Roma path for Romania.
 - Temporarily re-enabled the non-MTG (Man the Guns) naval tech tree.
+- Reworked the doctrines.
 ## Bugfixes
 - Fixed a crash after a few days of playing on the 1946 start date.
 - Fixed a crash when loading in to the 1941 start date.
@@ -24,6 +25,7 @@
 - Konstantinos Logothetopoulos will be the Greek puppet leader if master is fascist.
 ## QoL
 - Characters reworked for the US.
+- Slightly improved the AI.
 ## GFX
 ## Removals
 - Removed temporary solution for coal.
