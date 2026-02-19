@@ -123,7 +123,7 @@
 ## GFX
 - Uncompressed a lot of focus icons
 
-# February Update - 1.7.2
+# Opre Roma! - 1.7.2
 ## Additions
 - Added significantly more accurate coal distribution.
 - Added a decision as a backup for when the era doesn't change correctly. It shows up about 2 weeks into each era if you're still in the previous one.
