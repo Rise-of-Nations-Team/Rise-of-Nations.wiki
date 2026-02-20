@@ -5,6 +5,7 @@
 - Base map files are now free of errors.
 - Fixed a typo in a developer's name in the credits.
 - Timor-Leste should now have it's cores properly applied.
+- Decisions that were supposed to highlight states will now do so correctly
 ## Balance
 ## QoL
 ## GFX
