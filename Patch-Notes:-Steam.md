@@ -4,6 +4,7 @@
 - Fixed Lithuania's borders in 1933 - 1939 start dates.
 - Base map files are now free of errors.
 - Fixed a typo in a developer's name in the credits.
+- Timor-Leste should now have it's cores properly applied.
 ## Balance
 ## QoL
 ## GFX
