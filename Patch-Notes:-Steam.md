@@ -7,6 +7,7 @@
 - Timor-Leste should now have it's cores properly applied.
 - Decisions that were supposed to highlight states will now do so correctly.
 - Only the USA can now grant statehood.
+- Era change will no longer spam events.
 ## Balance
 ## QoL
 ## GFX
