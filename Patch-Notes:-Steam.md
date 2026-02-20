@@ -2,7 +2,7 @@
 ## Additions
 ## Bugfixes
 - Fixed Lithuania's borders in 1933 - 1939 start dates.
-- Map is now free of errors.
+- Base map files are now free of errors.
 ## Balance
 ## QoL
 ## GFX
