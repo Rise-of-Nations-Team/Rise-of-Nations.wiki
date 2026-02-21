@@ -14,6 +14,7 @@
 - The CSTO Member idea will now be correctly applied on startup when starting after the year 2000.
 - Events for Vichy France will trigger correctly.
 - Some designer bonuses are now applied correctly.
+- Russia has cores again.
 ## Balance
 ## QoL
 ## GFX
