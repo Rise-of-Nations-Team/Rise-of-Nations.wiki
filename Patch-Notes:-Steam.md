@@ -11,6 +11,7 @@
 - French politics will update.
 - War justifications spawn events again.
 - Nukes now correctly remove civilian factories.
+- The CSTO Member idea will now be correctly applied on startup when starting after the year 2000.
 ## Balance
 ## QoL
 ## GFX
