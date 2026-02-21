@@ -16,6 +16,7 @@
 - Some designer bonuses are now applied correctly.
 - Russia has cores again.
 - Japan now correctly peaces out Brazil if the Allies surrender.
+- Emptied the Reichstag's supply of fire extinguishers for the second time this year.
 ## Balance
 ## QoL
 ## GFX
