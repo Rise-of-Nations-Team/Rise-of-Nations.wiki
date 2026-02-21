@@ -8,6 +8,8 @@
 - Decisions that were supposed to highlight states will now do so correctly.
 - Only the USA can now grant statehood.
 - Era change will no longer spam events.
+- French politics will update.
+- War justifications spawn events again.
 ## Balance
 ## QoL
 ## GFX
