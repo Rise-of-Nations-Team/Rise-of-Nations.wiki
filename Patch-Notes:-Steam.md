@@ -10,6 +10,7 @@
 - Era change will no longer spam events.
 - French politics will update.
 - War justifications spawn events again.
+- Nukes now correctly remove civilian factories.
 ## Balance
 ## QoL
 ## GFX
