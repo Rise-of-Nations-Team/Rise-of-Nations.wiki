@@ -15,6 +15,7 @@
 - Events for Vichy France will trigger correctly.
 - Some designer bonuses are now applied correctly.
 - Russia has cores again.
+- Japan now correctly peaces out Brazil if the Allies surrender.
 ## Balance
 ## QoL
 ## GFX
