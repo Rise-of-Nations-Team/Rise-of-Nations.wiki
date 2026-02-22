@@ -18,6 +18,7 @@
 - Japan now correctly peaces out Brazil if the Allies surrender.
 - Emptied the Reichstag's supply of fire extinguishers for the second time this year.
 - Cold war events for USA's and New Zealand's special forces now correctly spawn a division in their respective capitals.
+- US territories and other puppets now appear during country selection.
 ## Balance
 ## QoL
 ## GFX
