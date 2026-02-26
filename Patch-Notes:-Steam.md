@@ -25,3 +25,6 @@
 - A lot of decision checks have been optimized.
 ## GFX
 ## Removals
+- Temporarily removed the Crisis mechanic until the source of the lag can be determined and it can be balanced better.
+- Removed War Exhaustion.
+- Removed Devastation.
