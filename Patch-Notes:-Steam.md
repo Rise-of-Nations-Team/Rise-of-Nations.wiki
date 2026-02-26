@@ -22,5 +22,6 @@
 - Hawaii no longer ambitious.
 ## Balance
 ## QoL
+- A lot of decision checks have been optimized.
 ## GFX
 ## Removals
