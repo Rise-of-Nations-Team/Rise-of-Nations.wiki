@@ -24,6 +24,7 @@
 - Some events in the Zombies mode had their triggers corrected.
 - Corrected some events regarding Albania not being fired correctly.
 - The US focus Question of Establishment now checks for the characters instead of just their name.
+- The early tank engine technology is now linked to and displays it's prerequisite technology.
 ## Balance
 ## QoL
 - A lot of decision checks have been optimized.
