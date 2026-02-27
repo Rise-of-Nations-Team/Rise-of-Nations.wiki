@@ -28,6 +28,7 @@
 - The Mexican WW2 decision "Approach Mexican spy cells in the United States" now has it's intended effect.
 ## Balance
 ## QoL
+- Significantly optimized era change logic.
 - A lot of decision checks have been optimized.
 ## GFX
 ## Removals
