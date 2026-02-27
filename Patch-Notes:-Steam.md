@@ -23,6 +23,7 @@
 - Río de la Plata naval exercises will trigger correctly.
 - Some events in the Zombies mode had their triggers corrected.
 - Corrected some events regarding Albania not being fired correctly.
+- The US focus Question of Establishment now checks for the characters instead of just their name.
 ## Balance
 ## QoL
 - A lot of decision checks have been optimized.
