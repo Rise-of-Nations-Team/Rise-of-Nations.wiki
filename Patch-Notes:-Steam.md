@@ -20,6 +20,9 @@
 - Cold war events for USA's and New Zealand's special forces now correctly spawn a division in their respective capitals.
 - US territories and other puppets now appear during country selection.
 - Hawaii no longer ambitious.
+- Río de la Plata naval exercises will trigger correctly.
+- Some events in the Zombies mode had their triggers corrected.
+- Corrected some events regarding Albania not being fired correctly.
 ## Balance
 ## QoL
 - A lot of decision checks have been optimized.
