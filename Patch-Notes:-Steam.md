@@ -5,6 +5,7 @@
 - US focus trees have been returned to existence.
 - Fixed missing localisation in carlist war decisions.
 - Carlist war decisions disappear correctly now.
+- Práxedes Mateo-Sagasta will now only die once.
 ## Balance
 ## QoL
 ## GFX
