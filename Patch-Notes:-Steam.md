@@ -27,6 +27,7 @@
 - The early tank engine technology is now linked to and displays it's prerequisite technology.
 - The Mexican WW2 decision "Approach Mexican spy cells in the United States" now has it's intended effect.
 - The Korean event "Japan Presents us with an Ultimatum" no longer has 2 options with the same name but different effects.
+- Events in the interwar generic tree should now complete the correct focuses.
 ## Balance
 ## QoL
 - Significantly optimized era change logic.
