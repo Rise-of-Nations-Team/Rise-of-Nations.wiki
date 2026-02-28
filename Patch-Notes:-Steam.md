@@ -23,9 +23,10 @@
 - Río de la Plata naval exercises will trigger correctly.
 - Some events in the Zombies mode had their triggers corrected.
 - Corrected some events regarding Albania not being fired correctly.
-- The US focus Question of Establishment now checks for the characters instead of just their name.
+- The US focus "Question of Establishment" now checks for the characters instead of just their name.
 - The early tank engine technology is now linked to and displays it's prerequisite technology.
 - The Mexican WW2 decision "Approach Mexican spy cells in the United States" now has it's intended effect.
+- The Korean event "Japan Presents us with an Ultimatum" no longer has 2 options with the same name but different effects.
 ## Balance
 ## QoL
 - Significantly optimized era change logic.
