@@ -28,6 +28,7 @@
 - The Mexican WW2 decision "Approach Mexican spy cells in the United States" now has it's intended effect.
 - The Korean event "Japan Presents us with an Ultimatum" no longer has 2 options with the same name but different effects.
 - Events in the interwar generic tree should now complete the correct focuses.
+- Interwar air focuses now check for By Blood Alone technologies if the DLC is enabled.
 ## Balance
 ## QoL
 - Significantly optimized era change logic.
