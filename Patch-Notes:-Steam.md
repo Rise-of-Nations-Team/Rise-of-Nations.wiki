@@ -2,6 +2,8 @@
 ## Additions
 ## Bugfixes
 - 4th Carlist War no longer starts instantly upon completion of the focus "Legacy of the Carlist Wars".
+- US focus trees have been returned to existence.
+- Fixed missing localisation in carlist war decisions.
 ## Balance
 ## QoL
 ## GFX
