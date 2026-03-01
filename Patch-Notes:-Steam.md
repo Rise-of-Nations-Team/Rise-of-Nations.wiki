@@ -12,3 +12,4 @@
 ## QoL
 ## GFX
 ## Removals
+- Removed Crisis (again)
