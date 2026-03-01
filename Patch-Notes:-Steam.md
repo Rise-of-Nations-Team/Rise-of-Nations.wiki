@@ -11,6 +11,7 @@
 - The Viceroyalty subject type now works as intended.
 - The "Destiny of Canada" event now gets fired correctly by the decision with the same name.
 - The PRC event "Long March Begins" fires correctly.
+- The decisions for Italian minors to gain cores now appear correctly.
 ## Balance
 ## QoL
 ## GFX
