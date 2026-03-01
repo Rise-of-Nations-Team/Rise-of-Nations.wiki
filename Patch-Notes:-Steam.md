@@ -7,6 +7,7 @@
 - Carlist war decisions disappear correctly now.
 - Práxedes Mateo-Sagasta will now only die once.
 - Joint focus "Expand the Army" for Carlist Spain no longer takes 0 days to complete.
+- Fiked unlocalised strung SPR_central_american_diplomacy_tt in the Central American Diplomacy focus.
 ## Balance
 ## QoL
 ## GFX
