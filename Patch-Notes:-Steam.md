@@ -12,6 +12,7 @@
 - The "Destiny of Canada" event now gets fired correctly by the decision with the same name.
 - The PRC event "Long March Begins" fires correctly.
 - The decisions for Italian minors to gain cores now appear correctly.
+- Fixed some bugs in M.I.O. visibility.
 ## Balance
 ## QoL
 ## GFX
