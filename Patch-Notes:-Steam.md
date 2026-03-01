@@ -1,4 +1,4 @@
-# PLACEHOLDER UPDATE - 1.7.4
+# ¡Arriba España! - 1.7.4
 ## Additions
 ## Bugfixes
 - 4th Carlist War no longer starts instantly upon completion of the focus "Legacy of the Carlist Wars".
@@ -13,6 +13,7 @@
 - The PRC event "Long March Begins" fires correctly.
 - The decisions for Italian minors to gain cores now appear correctly.
 - Fixed some bugs in M.I.O. visibility.
+- Commonwealth of Nations formable now gives every core it should.
 ## Balance
 ## QoL
 ## GFX
