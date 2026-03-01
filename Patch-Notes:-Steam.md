@@ -6,6 +6,7 @@
 - Fixed missing localisation in carlist war decisions.
 - Carlist war decisions disappear correctly now.
 - Práxedes Mateo-Sagasta will now only die once.
+- Joint focus "Expand the Army" for Carlist Spain no longer takes 0 days to complete.
 ## Balance
 ## QoL
 ## GFX
