@@ -9,6 +9,8 @@
 - Joint focus "Expand the Army" for Carlist Spain no longer takes 0 days to complete.
 - Fixed unlocalised string SPR_central_american_diplomacy_tt in the Central American Diplomacy focus.
 - The Viceroyalty subject type now works as intended.
+- The "Destiny of Canada" event now gets fired correctly by the decision with the same name.
+- The PRC event "Long March Begins" fires correctly.
 ## Balance
 ## QoL
 ## GFX
