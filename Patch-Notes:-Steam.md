@@ -14,6 +14,7 @@
 - The decisions for Italian minors to gain cores now appear correctly.
 - Fixed some bugs in M.I.O. visibility.
 - Commonwealth of Nations formable now gives every core it should.
+- German political party names should be displayed correctly.
 ## Balance
 ## QoL
 ## GFX
