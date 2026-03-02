@@ -1,5 +1,5 @@
 # Final Strike - 1.6.2
-## Upated to 1.16
+## Updated to 1.16
 ## Additions
 - **Redesigned German focus tree WW2 (without the Commie branch revamp)**
 - **Redesigned Nationalist China focus tree WW2**
