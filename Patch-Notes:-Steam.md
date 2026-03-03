@@ -16,6 +16,8 @@
 - Commonwealth of Nations formable now gives every core it should.
 - German political party names should be displayed correctly.
 - Cuban focus "Live Germany!" is now correctly exclusive with the focuses it should.
+- DNC Ottoman Empire focuses that were supposed to give ideas will now do so correctly.
+- Fixed some focus icons in the Ottoman DNC focus tree.
 ## Balance
 ## QoL
 ## GFX
