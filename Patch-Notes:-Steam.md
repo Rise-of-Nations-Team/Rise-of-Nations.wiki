@@ -15,6 +15,7 @@
 - Fixed some bugs in M.I.O. visibility.
 - Commonwealth of Nations formable now gives every core it should.
 - German political party names should be displayed correctly.
+- Cuban focus "Live Germany!" is now correctly exclusive with the focuses it should.
 ## Balance
 ## QoL
 ## GFX
