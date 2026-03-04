@@ -18,8 +18,9 @@
 - Cuban focus "Live Germany!" is now correctly exclusive with the focuses it should.
 - DNC Ottoman Empire focuses that were supposed to give ideas will now do so correctly.
 - Fixed some focus icons in the Ottoman DNC focus tree.
+- Fixed a bug where generic decisions didn't appear.
 ## Balance
 ## QoL
 ## GFX
 ## Removals
-- Removed Crisis (again)
+- Removed Crisis (again).
