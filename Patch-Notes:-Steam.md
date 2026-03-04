@@ -19,6 +19,7 @@
 - DNC Ottoman Empire focuses that were supposed to give ideas will now do so correctly.
 - Fixed some focus icons in the Ottoman DNC focus tree.
 - Fixed a bug where generic decisions didn't appear.
+- The Vietnamese focus "Save Asia from Communism" now correctly checks for communists powers in Asia.
 ## Balance
 ## QoL
 ## GFX
