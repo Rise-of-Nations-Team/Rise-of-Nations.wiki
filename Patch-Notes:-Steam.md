@@ -1,5 +1,6 @@
 # ¡Arriba España! - 1.7.4
 ## Additions
+- [NCNS] Added custom factions for WW1.
 ## Bugfixes
 - 4th Carlist War no longer starts instantly upon completion of the focus "Legacy of the Carlist Wars".
 - US focus trees have been returned to existence.
@@ -20,6 +21,7 @@
 - Fixed some focus icons in the Ottoman DNC focus tree.
 - Fixed a bug where generic decisions didn't appear.
 - The Vietnamese focus "Save Asia from Communism" now correctly checks for communists powers in Asia.
+- Central Powers are now created after the Boxer Rebellion.
 ## Balance
 ## QoL
 ## GFX
