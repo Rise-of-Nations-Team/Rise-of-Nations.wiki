@@ -2,6 +2,7 @@
 ## Additions
 ## Bugfixes
 - The Gambian coup of 1994 now triggers correctly.
+- Alaska no longer called Alaksa.
 ## Balance
 ## QoL
 ## GFX
