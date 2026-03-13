@@ -3,6 +3,7 @@
 ## Bugfixes
 - The Gambian coup of 1994 now triggers correctly.
 - Alaska no longer called Alaksa.
+- The Viceroyalty puppet type no longer shows up in the autonomy system.
 ## Balance
 ## QoL
 ## GFX
