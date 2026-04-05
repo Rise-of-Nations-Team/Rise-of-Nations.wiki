@@ -8,6 +8,7 @@
 - AI will now calculate it's willingness to take certain event options more accurately.
 - Fixed some typos.
 ## Balance
+- Smuggle weapons in the eyes of the Foreigners: 50000% -> 2500%
 ## QoL
 - Slightly optimised daily ticks.
 - Increased number of dynamic tags.
