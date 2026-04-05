@@ -6,7 +6,11 @@
 - The Viceroyalty puppet type no longer shows up in the autonomy system.
 - Carlist war now fires correctly once the timer is over.
 - Alfonso XIII no longer gets attacked every day.
+- AI will now calculate it's willingness to take certain event options more accurately.
+- Fixed some typos.
 ## Balance
 ## QoL
+- Slightly optimised daily ticks.
+- Increased number of dynamic tags.
 ## GFX
 ## Removals
