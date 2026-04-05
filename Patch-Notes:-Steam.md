@@ -7,6 +7,7 @@
 - Alfonso XIII no longer gets attacked every day.
 - AI will now calculate it's willingness to take certain event options more accurately.
 - Fixed some typos.
+- Fixed some missing localisation.
 ## Balance
 - Smuggle weapons in the eyes of the Foreigners: 50000% -> 2500%
 - Smuggle weapons in the eyes of the Foreigners: AI no longer considers it's stockpiles when deciding on enabling the decision.
