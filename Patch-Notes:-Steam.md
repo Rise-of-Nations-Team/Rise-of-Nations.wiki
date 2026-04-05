@@ -11,6 +11,7 @@
 ## Balance
 - Smuggle weapons in the eyes of the Foreigners: 50000% -> 2500%
 - Smuggle weapons in the eyes of the Foreigners: AI no longer considers it's stockpiles when deciding on enabling the decision.
+- Establishing the Government of National Salvation: made event easier to trigger.
 ## QoL
 - Slightly optimised daily ticks.
 - Increased number of dynamic tags.
