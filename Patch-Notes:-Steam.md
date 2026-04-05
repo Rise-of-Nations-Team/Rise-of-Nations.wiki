@@ -12,6 +12,8 @@
 - Smuggle weapons in the eyes of the Foreigners: 50000% -> 2500%
 - Smuggle weapons in the eyes of the Foreigners: AI no longer considers it's stockpiles when deciding on enabling the decision.
 - Establishing the Government of National Salvation: made event easier to trigger.
+- Immediate Military Deployment: no longer spawns a navy.
+- Immediate Military Deployment: spawns fewer infantry divisions.
 ## QoL
 - Slightly optimised daily ticks.
 - Increased number of dynamic tags.
