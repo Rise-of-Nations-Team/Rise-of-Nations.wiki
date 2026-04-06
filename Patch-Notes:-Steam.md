@@ -14,6 +14,11 @@
 - Establishing the Government of National Salvation: made event easier to trigger.
 - Immediate Military Deployment: no longer spawns a navy.
 - Immediate Military Deployment: spawns fewer infantry divisions.
+- Realpolitik: Training Time 10% -> 0%
+- Realpolitik: Justify war goal time 10% -> 0%
+- Realpolitik: Political advisor cost 0% -> -10%
+- Realpolitik: Stability 0% -> 2.5%
+- Weltpolitik: Political power gain -0.2 -> -0.1
 ## QoL
 - Slightly optimised daily ticks.
 - Increased number of dynamic tags.
