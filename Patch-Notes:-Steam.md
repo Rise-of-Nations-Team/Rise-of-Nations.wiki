@@ -7,6 +7,7 @@
 - Alfonso XIII no longer gets attacked every day.
 - AI will now calculate it's willingness to take certain event options more accurately.
 - Fixed Portuguese WW2 events being borked.
+- Internal faction decisions now work properly.
 - Fixed some typos.
 - Fixed some missing localisation.
 ## Balance
