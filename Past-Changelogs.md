@@ -220,8 +220,8 @@
 - Central Powers are now created after the Boxer Rebellion.
 ## Removals
 - Removed Crisis (again).
+
 # ¡Arriba España! - 1.7.5
-## Additions
 ## Bugfixes
 - The Gambian coup of 1994 now triggers correctly.
 - The Viceroyalty puppet type no longer shows up in the autonomy system.
@@ -246,5 +246,3 @@
 ## QoL
 - Slightly optimised daily ticks.
 - Increased number of dynamic tags.
-## GFX
-## Removals
