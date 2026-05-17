@@ -4,5 +4,6 @@
 - US Elections will fire propperly again.
 ## Balance
 ## QoL
+- Removed .git folder.
 ## GFX
 ## Removals
