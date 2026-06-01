@@ -9,6 +9,7 @@
 - The Sumbarines subdoctrine Long Range Submarines required an invisible special project, but could be selected anyway.
 - Germany will start with Slovakia and Croatia puppeted correctly when applicable.
 - The Committee of Uhtua will correctly lead Karelia in the 1919 start date.
+- The Fusion Engine giving +1000% range now gives the intended +100%
 ## Balance
 ## QoL
 ## GFX
