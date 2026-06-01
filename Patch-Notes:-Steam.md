@@ -1,4 +1,4 @@
-# PLACEHOLDER UPDATE - 1.7.6
+# First Strike - 1.8.0
 ## Additions
 ## Bugfixes
 - Hovering over the Infiltration Tactics operations subdoctrine no longer crashes the game.
