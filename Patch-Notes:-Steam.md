@@ -7,6 +7,8 @@
 - Rhineland fully remilitarizes when taking the focus.
 - The Screens subdoctrine Screen Support Focus no longer requires an invisible special project.
 - The Sumbarines subdoctrine Long Range Submarines required an invisible special project, but could be selected anyway.
+- Germany will start with Slovakia and Croatia puppeted correctly when applicable.
+- The Committee of Uhtua will correctly lead Karelia in the 1919 start date.
 ## Balance
 ## QoL
 ## GFX
