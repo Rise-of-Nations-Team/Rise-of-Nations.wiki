@@ -1,4 +1,4 @@
-# First Strike - 1.8.0
+# Homefront - 1.8.0
 ## Additions
 ## Bugfixes
 - Hovering over the Infiltration Tactics operations subdoctrine no longer crashes the game.
