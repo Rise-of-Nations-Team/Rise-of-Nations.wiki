@@ -247,7 +247,7 @@
 - Slightly optimised daily ticks.
 - Increased number of dynamic tags.
 
-# Homefront - 1.8.0
+# ¡Arriba España! - 1.7.6
 ## Bugfixes
 - Hovering over the Infiltration Tactics operations subdoctrine no longer crashes the game.
 - Fixed a crash in 1910 relating to the Italian focus tree.
