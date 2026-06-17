@@ -23,6 +23,10 @@
 - Mandate Secured: Surrender limit 75% -> 10%
 - Mandate Secured: Factory output 0% -> 25%
 - Organizer Inspector: Surrender limit 15% -> 7.5%
+- Militaristic Nationalist: Surrender limit 20% -> 10%
+- The Southern Tiger: Surrender limit 50% -> 10%
+- Black Baron: Surrender limit: 20% -> 10%
+- The Permanent Leader: Surrender limit 20% -> 5%
 ## QoL
 - Made events from war justifications show up less.
 ## GFX
