@@ -9,10 +9,17 @@
 - Inviting a subject that's not marked as a puppet to your faction no longer invalidates Sunset Invasion.
 - NATO will now get created correctly in a few cases where it wasn't.
 - Fixed a bug in the automatic era changing logic which caused it to sometimes not change the era propperly.
+- Fixed some typos.
 ## Balance
 - Boxer Protocols: Factory output -500% -> -250%
 - Boxer Protocols: Dockyard output -500% -> -250%
 - Outdated Army: Surrender limit 20% -> 0%
+- Balanced Mandate: Surrender limit 20% -> 0%
+- Balanced Mandate: Factory output 0% -> 10%
+- Very Stable Mandate: Surrender limit 40% -> 0%
+- Very Stable Mandate: Factory output 0% -> 20%
+- Mandate Secured: Surrender limit 75% -> 10%
+- Mandate Secured: Factory output 0% -> 25%
 ## QoL
 - Made events from war justifications show up less.
 ## GFX
