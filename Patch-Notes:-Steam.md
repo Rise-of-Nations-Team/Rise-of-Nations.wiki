@@ -22,6 +22,7 @@
 - Very Stable Mandate: Factory output 0% -> 20%
 - Mandate Secured: Surrender limit 75% -> 10%
 - Mandate Secured: Factory output 0% -> 25%
+- Organizer Inspector: Surrender limit 15% -> 7.5%
 ## QoL
 - Made events from war justifications show up less.
 ## GFX
