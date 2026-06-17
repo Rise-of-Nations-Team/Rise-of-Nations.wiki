@@ -11,6 +11,7 @@
 ## Balance
 - Boxer Protocols: Factory output -500% -> -250%
 - Boxer Protocols: Dockyard output -500% -> -250%
+- Outdated Army: Surrender limit 20% -> 10%
 ## QoL
 - Made events from war justifications show up less.
 ## GFX
