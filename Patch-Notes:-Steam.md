@@ -9,6 +9,7 @@
 - Inviting a subject that's not marked as a puppet to your faction no longer invalidates Sunset Invasion.
 - NATO will now get created correctly in a few cases where it wasn't.
 - Fixed a bug in the automatic era changing logic which caused it to sometimes not change the era propperly.
+- The Event for the end of the 4th Carlist war will now fire correctly.
 - Fixed some typos.
 ## Balance
 - Boxer Protocols: Factory output -500% -> -250%
