@@ -9,6 +9,8 @@
 - Inviting a subject that's not marked as a puppet to your faction no longer invalidates Sunset Invasion.
 - Nato will now get created correctly in a few cases where it wasn't.
 ## Balance
+- Boxer Protocols: Factory output -500% -> -250%
+- Boxer Protocols: Dockyard output -500% -> -250%
 ## QoL
 - Made events from war justifications show up less.
 ## GFX
