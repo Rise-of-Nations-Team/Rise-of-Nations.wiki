@@ -7,7 +7,7 @@
 - The Invite Foreign Industries decision category now has an icon.
 - The Border Clashes decision category now has an icon.
 - Inviting a subject that's not marked as a puppet to your faction no longer invalidates Sunset Invasion.
-- Nato will now get created correctly in a few cases where it wasn't.
+- NATO will now get created correctly in a few cases where it wasn't.
 - Fixed a bug in the automatic era changing logic which caused it to sometimes not change the era propperly.
 ## Balance
 - Boxer Protocols: Factory output -500% -> -250%
