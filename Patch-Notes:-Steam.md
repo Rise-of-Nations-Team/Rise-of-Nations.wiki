@@ -1,5 +1,5 @@
 # The Homefront - 1.7.8
-# Updated to 1.19
+## Updated to 1.19
 ## Additions
 - [NCNS] Added some NATO related content.
 ## Bugfixes
