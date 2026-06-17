@@ -10,6 +10,7 @@
 - NATO will now get created correctly in a few cases where it wasn't.
 - Fixed a bug in the automatic era changing logic which caused it to sometimes not change the era propperly.
 - The Event for the end of the 4th Carlist war will now fire correctly.
+- The Boxers rising up a second time should happen less often.
 - Fixed some typos.
 ## Balance
 - Boxer Protocols: Factory output -500% -> -250%
