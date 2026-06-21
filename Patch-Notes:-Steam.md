@@ -6,5 +6,7 @@
 - Era changes will no longer randomly trigger.
 ## Balance
 ## QoL
+- Unplayed countries will no longer be displayed first in the bookmark screen.
+- Majors will no longer be included in the list of minors on the bookmark screen.
 ## GFX
 ## Removals
