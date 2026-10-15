@@ -6,6 +6,5 @@
 - Body Armor now gets localized correctly.
 ## Balance
 ## QoL
-- Improved Zombie and Missle tech descriptions.
 ## GFX
 ## Removals
