@@ -1,4 +1,4 @@
-# The Homefront - 1.7.10
+# The Homefront - 1.7.11
 ## Additions
 - Event flavor text has been improved in some cases.
 ## Bugfixes
