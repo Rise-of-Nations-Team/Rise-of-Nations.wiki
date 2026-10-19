@@ -6,6 +6,7 @@
 - Some missing or generic portraits will now get displayed as intended.
 - Body Armor now gets localized correctly.
 - The 1900 Shoubak Revolt now correctly spawns in Jordan.
+- Fixed an oversight where the US national spirit Organized Filipino Militias didn't get removed if the Phillipines were granted independence.
 ## Balance
 ## QoL
 ## GFX
