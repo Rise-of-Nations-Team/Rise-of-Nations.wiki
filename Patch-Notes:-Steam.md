@@ -8,6 +8,7 @@
 - Body Armor now gets localized correctly.
 - The 1900 Shoubak Revolt now correctly spawns in Jordan.
 - Fixed an oversight where the US national spirit Organized Filipino Militias didn't get removed if the Philippines were granted independence.
+- Anti-air research correctly increases the level limit on anti-air buildings.
 ## Balance
 ## QoL
 - Focuses that only remove the US national spirit Organized Filipino Militias can now be bypassed if the national spirit has been removed.
