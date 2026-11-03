@@ -12,5 +12,6 @@
 ## Balance
 ## QoL
 - Focuses that only remove the US national spirit Organized Filipino Militias can now be bypassed if the national spirit has been removed.
+- Added repair priority from the 1.19.4 War Effort patch.
 ## GFX
 ## Removals
