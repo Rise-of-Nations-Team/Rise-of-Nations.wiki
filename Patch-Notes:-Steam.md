@@ -4,6 +4,7 @@
 - Reworked characters.
 ## Bugfixes
 - Propaganda Campaigns and the Moon Race have been readded after an accidental removal.
+- Added missing tooltips to bookmarks.
 ## Balance
 ## QoL
 - Added repair priority from the 1.19.4 War Effort patch.
