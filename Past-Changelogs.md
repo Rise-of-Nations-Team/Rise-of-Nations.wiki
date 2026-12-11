@@ -318,4 +318,3 @@
 - Anti-air research correctly increases the level limit on anti-air buildings.
 ## QoL
 - Focuses that only remove the US national spirit Organized Filipino Militias can now be bypassed if the national spirit has been removed.
-## GFX
